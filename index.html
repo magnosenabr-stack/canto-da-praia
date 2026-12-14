@@ -27,7 +27,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--ink);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spacing:-.01em;text-wrap-style:balance}
 p{text-wrap-style:pretty}
@@ -99,7 +99,9 @@ p{text-wrap-style:pretty}
 .sold-txt{flex:1}
 .sold-txt b{display:block;font-family:var(--serif);font-size:clamp(28px,3vw,38px);line-height:1.1;color:#fff;font-weight:700}
 .sold-txt span{display:block;color:#cfc8b6;margin-top:8px;font-size:16px}
-@media (max-width:900px){.sold-in{flex-direction:column;text-align:center;gap:14px;padding:40px 0}.sold-in .btn{width:100%}.sold-num{font-size:96px}}
+.sold-art{flex:none;width:280px;border-radius:22px;overflow:hidden;border:1px solid rgba(227,194,126,.45);box-shadow:0 30px 70px -25px rgba(0,0,0,.8),0 0 40px -10px rgba(242,179,42,.35)}
+.sold-art img{width:100%}
+@media (max-width:900px){.sold-in{flex-direction:column;text-align:center;gap:18px;padding:40px 0}.sold-in .btn{width:100%}.sold-art{width:min(340px,100%)}}
 /* faixa */
 .marquee{border-block:1px solid rgba(227,194,126,.18);background:linear-gradient(90deg,#0b1a21,#0f2526,#0b1a21);overflow:hidden;padding:18px 0}
 .marquee-track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite}
@@ -380,9 +382,9 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
 <!-- PROVA: 2 VENDIDAS -->
 <section class="sold-band">
   <div class="wrap sold-in rv">
-    <div class="sold-num"><span class="gold-hero">2</span></div>
+    <a class="sold-art" data-wa="Oi, Alexandre! Vi o post das 2 unidades vendidas a 300 m do mar. Quero saber mais." href="#" aria-label="Quero saber mais no WhatsApp"><img src="img/2-vendidas.jpg" alt="Alexandre Diniz: 2 unidades vendidas em menos de um mês, a 300 metros do mar em Itapema" width="1080" height="1921" loading="lazy"></a>
     <div class="sold-txt">
-      <b>unidades vendidas em menos de um mês, a 300 metros do mar.</b>
+      <b><span class="gold">2 unidades vendidas</span> em menos de um mês, a 300 metros do mar.</b>
       <span>Quem chegou primeiro já garantiu a sua. A condição desta etapa vale até 31/12.</span>
     </div>
     <a class="btn btn-wa" data-wa="Oi, Alexandre! Vi que já venderam 2 unidades em menos de um mês. Quero ver o que ainda tem disponível." href="#"><svg><use href="#wa"/></svg>Ver o que ainda tem</a>
