@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Canto da Praia, Itapema | A 300 m do mar, entrada de R$ 99 mil | Alexandre Diniz</title>
-<meta name="description" content="Pré-lançamento de alto padrão a 300 metros do mar no Canto da Praia, Itapema. Entrada de R$ 99 mil, 120x de R$ 3.500 + reforços direto com a construtora e correção somente pelo CUB. Condição até 31/12.">
-<meta property="og:title" content="Canto da Praia, Itapema · A 300 m do mar, entrada de R$ 99 mil">
-<meta property="og:description" content="120x de R$ 3.500 + reforços, direto com a construtora. Correção somente pelo CUB. 12 unidades nesta etapa, até 31/12.">
+<title>Canto da Praia, Itapema | A 300 m do mar, entrada a partir de R$ 99 mil | Alexandre Diniz</title>
+<meta name="description" content="Pré-lançamento de alto padrão a 300 metros do mar no Canto da Praia, Itapema. Entrada a partir de R$ 99 mil, 120x de R$ 3.500 + 10 reforços anuais direto com a construtora e correção somente pelo CUB. Condição até 31/12.">
+<meta property="og:title" content="Canto da Praia, Itapema · A 300 m do mar, entrada a partir de R$ 99 mil">
+<meta property="og:description" content="120x de R$ 3.500 + 10 reforços anuais, direto com a construtora. Correção somente pelo CUB. 12 unidades nesta etapa, até 31/12.">
 <meta property="og:image" content="https://magnosenabr-stack.github.io/canto-da-praia/img/edificio.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#060d12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
 <!-- PIXEL DO META: [INSERIR] o Dev instala aqui (PageView + Lead no clique do WhatsApp) -->
 <style>
 :root{
@@ -37,7 +37,7 @@ p{text-wrap-style:pretty}
 .gold{background:linear-gradient(100deg,var(--gold3) 0%,var(--gold) 35%,var(--gold2) 70%,var(--gold3) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s ease-in-out infinite}
 @keyframes sheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .nowrap{white-space:nowrap}
-.gold-hero{font-weight:700;font-size:1.08em;background:linear-gradient(100deg,#fff6d8 0%,#ffe08a 30%,#f5c451 55%,#fff1c2 80%,#ffe08a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(255,200,90,.55)) drop-shadow(0 2px 2px rgba(0,0,0,.6));animation:sheen 5s ease-in-out infinite}
+.gold-hero{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:1em;letter-spacing:-.01em;background:linear-gradient(100deg,#fff3c4 0%,#ffd25e 25%,#f2b32a 50%,#ffe9a0 75%,#ffd25e 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(255,190,60,.7)) drop-shadow(0 2px 2px rgba(0,0,0,.6));animation:sheen 5s ease-in-out infinite}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:999px;font-weight:800;font-size:16px;letter-spacing:.01em;padding:19px 30px;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden;cursor:pointer}
@@ -90,6 +90,16 @@ p{text-wrap-style:pretty}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .hero-note{margin-top:18px;font-size:13px;color:var(--muted)}
 
+.chip.hot{background:linear-gradient(100deg,rgba(242,179,42,.32),rgba(242,179,42,.12));border-color:rgba(255,210,94,.75);color:#fff3c4}
+.chip.hot i{background:#ffd25e;box-shadow:0 0 12px #ffd25e;animation:pulse 1.8s infinite}
+/* prova das vendas */
+.sold-band{background:radial-gradient(700px 300px at 15% 50%,rgba(242,179,42,.16),transparent 70%),linear-gradient(180deg,#0b1a1c,#0a1820);border-bottom:1px solid rgba(227,194,126,.18)}
+.sold-in{display:flex;align-items:center;gap:28px;padding:44px 0}
+.sold-num{font-family:"Playfair Display",Georgia,serif;font-size:120px;line-height:.8;flex:none}
+.sold-txt{flex:1}
+.sold-txt b{display:block;font-family:var(--serif);font-size:clamp(28px,3vw,38px);line-height:1.1;color:#fff;font-weight:700}
+.sold-txt span{display:block;color:#cfc8b6;margin-top:8px;font-size:16px}
+@media (max-width:900px){.sold-in{flex-direction:column;text-align:center;gap:14px;padding:40px 0}.sold-in .btn{width:100%}.sold-num{font-size:96px}}
 /* faixa */
 .marquee{border-block:1px solid rgba(227,194,126,.18);background:linear-gradient(90deg,#0b1a21,#0f2526,#0b1a21);overflow:hidden;padding:18px 0}
 .marquee-track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite}
@@ -273,6 +283,15 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
   .proof .btn{width:100%}
   .count div{min-width:68px}.count b{font-size:34px}
   .top .btn span{display:none}
+  .hero h1{font-size:41px}
+  .hero{align-items:flex-start;min-height:auto;padding-top:124px}
+  .hero .wrap{display:flex;flex-direction:column;align-items:flex-start}
+  .hero .lead{margin-bottom:20px}
+  .hero .hero-ctas{order:1;width:100%}
+  .hero .fx-hero{order:2;margin-top:18px}
+  .hero .chips{order:3;margin-bottom:0}
+  .hero .lead{font-size:16.5px}
+  .hero-note{display:none}
   .top .btn{padding:10px}
   .float{left:14px;right:14px;bottom:14px;justify-content:center}
   .map-cta{text-align:center;justify-content:center}
@@ -317,10 +336,11 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
   <div class="hero-bg" id="heroBg"></div>
   <div class="wrap">
     <span class="kicker rv">Pré-lançamento · Canto da Praia, Itapema</span>
-    <h1 class="rv d1">A 300 metros do mar, com entrada de <span class="gold-hero nowrap">R$ 99 mil.</span></h1>
-    <p class="lead rv d2"><b>120x de R$ 3.500 + reforços</b>, direto com a construtora. <b>Correção somente pelo CUB.</b> Plantas de 2, 3 e 4 suítes.</p>
+    <h1 class="rv d1">A 300 metros do mar, com entrada <span class="gold-hero">a partir de <span class="nowrap">R$ 99 mil.</span></span></h1>
+    <p class="lead rv d2"><b>120x de R$ 3.500 + 10 reforços anuais</b>, direto com a construtora. <b>Correção somente pelo CUB.</b> Plantas de 2, 3 e 4 suítes.</p>
     <div class="fx-hero rv d2" data-fxpair></div>
     <div class="chips rv d2">
+      <span class="chip hot"><i></i>2 unidades vendidas em menos de 1 mês</span>
       <span class="chip live"><i></i>12 unidades nesta etapa</span>
       <span class="chip"><i></i>Condição até 31/12</span>
       <span class="chip"><i></i>Sem juros</span>
@@ -335,10 +355,22 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>300 m do mar</span><span>Correção somente CUB</span><span>Entrada de R$ 99 mil</span><span>120x de R$ 3.500 + reforços</span><span>Direto com a construtora</span><span>2, 3 e 4 suítes</span><span>+6.000 m² de lazer</span><span>Até 31/12</span>
-    <span>300 m do mar</span><span>Correção somente CUB</span><span>Entrada de R$ 99 mil</span><span>120x de R$ 3.500 + reforços</span><span>Direto com a construtora</span><span>2, 3 e 4 suítes</span><span>+6.000 m² de lazer</span><span>Até 31/12</span>
+    <span>2 unidades vendidas em menos de 1 mês</span><span>300 m do mar</span><span>Correção somente CUB</span><span>Entrada a partir de R$ 99 mil</span><span>120x de R$ 3.500 + 10 reforços anuais</span><span>Direto com a construtora</span><span>2, 3 e 4 suítes</span><span>+6.000 m² de lazer</span><span>Até 31/12</span>
+    <span>2 unidades vendidas em menos de 1 mês</span><span>300 m do mar</span><span>Correção somente CUB</span><span>Entrada a partir de R$ 99 mil</span><span>120x de R$ 3.500 + 10 reforços anuais</span><span>Direto com a construtora</span><span>2, 3 e 4 suítes</span><span>+6.000 m² de lazer</span><span>Até 31/12</span>
   </div>
 </div>
+
+<!-- PROVA: 2 VENDIDAS -->
+<section class="sold-band">
+  <div class="wrap sold-in rv">
+    <div class="sold-num"><span class="gold-hero">2</span></div>
+    <div class="sold-txt">
+      <b>unidades vendidas em menos de um mês, a 300 metros do mar.</b>
+      <span>Quem chegou primeiro já garantiu a sua. A condição desta etapa vale até 31/12.</span>
+    </div>
+    <a class="btn btn-wa" data-wa="Oi, Alexandre! Vi que já venderam 2 unidades em menos de um mês. Quero ver o que ainda tem disponível." href="#"><svg><use href="#wa"/></svg>Ver o que ainda tem</a>
+  </div>
+</section>
 
 <!-- 2 · CONDIÇÃO -->
 <section class="sec offer" id="condicao">
@@ -353,13 +385,13 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
       <div class="rows">
         <div class="row"><span class="l">Entrada a partir de</span><span class="v">R$ 99 mil<span class="fx" data-brl="99000"></span></span></div>
         <div class="row"><span class="l">Parcelas sem juros, direto com a construtora</span><span class="v">120x <small>de R$ 3.500</small><span class="fx" data-brl="3500" data-pre="cada "></span></span></div>
-        <div class="row"><span class="l">Mais</span><span class="v" style="font-size:clamp(26px,2.6vw,32px)">reforços</span></div>
+        <div class="row"><span class="l">Mais</span><span class="v">10 <small>reforços anuais</small></span></div>
       </div>
       <div class="cub">
         <div class="seal">CUB</div>
         <div><b>Correção somente pelo CUB.</b><span>O índice da construção civil, e nenhum outro por cima.</span></div>
       </div>
-      <a class="btn btn-wa btn-full" data-wa="Oi, Alexandre! Quero a simulação da minha unidade no Canto da Praia (entrada de R$ 99 mil, 120x + reforços, correção CUB)." href="#"><svg><use href="#wa"/></svg>Quero a minha simulação</a>
+      <a class="btn btn-wa btn-full" data-wa="Oi, Alexandre! Quero a simulação da minha unidade no Canto da Praia (entrada a partir de R$ 99 mil, 120x + 10 reforços anuais, correção CUB)." href="#"><svg><use href="#wa"/></svg>Quero a minha simulação</a>
       <p class="fine">Disponibilidade, preço total e valor dos reforços saem na simulação da unidade.<br><span id="fxNote">Valores em dólar e euro aproximados, pela cotação comercial do momento. O pagamento é em reais.</span></p>
     </div>
   </div>
@@ -490,8 +522,8 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
     </div>
     <div class="faq">
       <div class="q rv"><button aria-expanded="false">Qual é a correção das parcelas?<span class="pl">+</span></button><div class="a"><div><p>Somente o CUB, o índice da construção civil. Nenhum outro índice por cima.</p></div></div></div>
-      <div class="q rv"><button aria-expanded="false">As parcelas têm juros?<span class="pl">+</span></button><div class="a"><div><p>Não. São 120 pagamentos de R$ 3.500 sem juros, direto com a construtora, mais os reforços.</p></div></div></div>
-      <div class="q rv"><button aria-expanded="false">Quanto são os reforços e o preço total?<span class="pl">+</span></button><div class="a"><div><p>Dependem da unidade e da planta escolhida. Eles saem na simulação, com a disponibilidade e o preço total. É só pedir no WhatsApp.</p></div></div></div>
+      <div class="q rv"><button aria-expanded="false">As parcelas têm juros?<span class="pl">+</span></button><div class="a"><div><p>Não. São 120 pagamentos de R$ 3.500 sem juros, direto com a construtora, mais 10 reforços anuais.</p></div></div></div>
+      <div class="q rv"><button aria-expanded="false">Quanto é cada reforço anual e o preço total?<span class="pl">+</span></button><div class="a"><div><p>São 10 reforços, um por ano. O valor de cada um depende da unidade e da planta escolhida e sai na simulação, com a disponibilidade e o preço total. É só pedir no WhatsApp.</p></div></div></div>
       <div class="q rv"><button aria-expanded="false">Quais plantas estão disponíveis?<span class="pl">+</span></button><div class="a"><div><p>Plantas de 2, 3 e 4 suítes. Nesta etapa são 12 unidades.</p></div></div></div>
       <div class="q rv"><button aria-expanded="false">Até quando vale essa condição?<span class="pl">+</span></button><div class="a"><div><p>A apresentação exclusiva vai até 31 de dezembro de 2026.</p></div></div></div>
       <div class="q rv"><button aria-expanded="false">Moro fora do Brasil. Consigo comprar?<span class="pl">+</span></button><div class="a"><div><p>Alexandre já atende brasileiros que moram no exterior. A conversa e a simulação começam pelo WhatsApp.</p></div></div></div>
@@ -504,7 +536,7 @@ footer .legal{width:100%;font-size:12px;color:#6f7774;line-height:1.6;margin-top
   <div class="wrap">
     <span class="kicker rv">Apresentação exclusiva</span>
     <h2 class="rv d1">12 unidades. Condição até <span class="gold nowrap">31 de dezembro.</span></h2>
-    <p class="sub rv d2">Entrada de R$ 99 mil, 120x de R$ 3.500 + reforços, correção somente pelo CUB. Peça as plantas e a simulação antes que esta etapa feche.</p>
+    <p class="sub rv d2">Entrada a partir de R$ 99 mil, 120x de R$ 3.500 + 10 reforços anuais, correção somente pelo CUB. Peça as plantas e a simulação antes que esta etapa feche.</p>
     <div class="fx-hero rv d2" data-fxpair style="justify-content:center;margin:-14px 0 30px"></div>
     <div class="count rv d2" id="count" aria-label="Tempo até 31 de dezembro">
       <div><b data-k="d">00</b><span>dias</span></div>
